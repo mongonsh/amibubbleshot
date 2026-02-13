@@ -1,0 +1,48 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden; /* Prevent scroll */
+  background: radial-gradient(ellipse at center, #1B2735 0%, #090A0F 100%);
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+/* Custom CSS for sparkle and bubbles */
+@keyframes jiggle {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.1, 0.9); }
+  50% { transform: scale(0.9, 1.1); }
+  75% { transform: scale(1.05, 0.95); }
+  100% { transform: scale(1); }
+}
+
+.squishy {
+  animation: jiggle 2s infinite ease-in-out;
+}
+
+.sparkling {
+  background: linear-gradient(135deg, #ff00cc, #3333ff);
+  box-shadow: 0 0 10px #ff00cc, 0 0 20px #3333ff; 
+}

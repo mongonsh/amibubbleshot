@@ -1,0 +1,15 @@
+node_modules
+webroot/node_modules
+**/node_modules
+.git
+.env
+dist
+src/test
+webroot/src
+webroot/public
+webroot/vite.config.ts
+webroot/index.html
+webroot/.gitignore
+webroot/package-lock.json
+webroot/package.json
+webroot/README.md
